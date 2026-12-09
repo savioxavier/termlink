@@ -125,6 +125,8 @@ func supportsHyperlinks() bool {
 
 			// Hyper Terminal used to be included in this list, and it even supports hyperlinks
 			// but the hyperlinks are pseudo-hyperlinks and are actually not clickable
+		case "rex":
+			return v.major >= 1
 		}
 	}
 
